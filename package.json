@@ -1,6 +1,6 @@
 {
-  "name": "heraclitus",
-  "version": "1.0.1",
+  "name": "@heraclitus-hq/cli",
+  "version": "1.1.0",
   "description": "Social media for developers. Send your release notes to Heraclitus from your terminal or CI, and get posts for X, LinkedIn and Bluesky written in your voice. Needs an API key, not access to your repo.",
   "homepage": "https://docs.heraclitus.io/setup/cli",
   "bugs": {

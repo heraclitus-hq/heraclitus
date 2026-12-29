@@ -4,7 +4,7 @@ Social media for developers. Each time you ship, [Heraclitus](https://heraclitus
 
 **No repo access.** Only the text you send (release notes, a CHANGELOG section or commit subjects) leaves your machine or CI, with your API key. Heraclitus never reads your code.
 
-This repo is both the GitHub Action (`heraclitus-hq/heraclitus@v1`) and the npm package [`heraclitus`](https://www.npmjs.com/package/heraclitus) (`npx heraclitus`). One file, `bin/heraclitus.mjs`, no dependencies, Node 18 or later.
+This repo is both the GitHub Action (`heraclitus-hq/heraclitus@v1`) and the npm package [`@heraclitus-hq/cli`](https://www.npmjs.com/package/@heraclitus-hq/cli) (`npx @heraclitus-hq/cli`). One file, `bin/heraclitus.mjs`, no dependencies, Node 18 or later.
 
 # GitHub Action
 
@@ -30,7 +30,7 @@ jobs:
           api-key: ${{ secrets.HERACLITUS_API_KEY }}
 ```
 
-Or run `npx heraclitus init` in your repo, which writes that file for you.
+Or run `npx @heraclitus-hq/cli init` in your repo, which writes that file for you.
 
 ### Inputs
 
@@ -65,16 +65,16 @@ export HERACLITUS_API_KEY=hk_live_...
 
 ```sh
 # Say it yourself
-npx heraclitus announce --title "Offline mode" --summary "The app now works without a connection and syncs when you're back."
+npx @heraclitus-hq/cli announce --title "Offline mode" --summary "The app now works without a connection and syncs when you're back."
 
 # A GitHub release: its name, notes, tag and link
-npx heraclitus announce --from-release v2.4.0
+npx @heraclitus-hq/cli announce --from-release v2.4.0
 
 # A section of CHANGELOG.md (the newest, or --version v2.4.0)
-npx heraclitus announce --from-changelog
+npx @heraclitus-hq/cli announce --from-changelog
 
 # Commit subjects since the last tag (chores, CI, tests, docs and bumps are left out)
-npx heraclitus announce --from-git
+npx @heraclitus-hq/cli announce --from-git
 ```
 
 Options: `--details`, `--version`, `--url`, `--image <https://…>` (repeatable), `--product <name>` when you have several, `--repo owner/name` (defaults to `git remote origin`, used only to find the product), `--dry-run` to see what would be sent, `--json` for scripts.
@@ -84,7 +84,7 @@ Sending the same `--version` twice is ignored, so a retried CI job doesn't write
 ## Write the workflow for you
 
 ```sh
-npx heraclitus init
+npx @heraclitus-hq/cli init
 ```
 
 writes `.github/workflows/heraclitus.yml`:

@@ -5,9 +5,9 @@
  * networks in your voice and waits for your approval. It sends only the text you give it (release notes, a
  * CHANGELOG section, commit subjects) with an API key. Heraclitus never gets access to your repository.
  *
- *   npx heraclitus announce --title "Offline mode" --summary "The app now works without a connection."
- *   npx heraclitus announce --from-release v2.4.0
- *   npx heraclitus init
+ *   npx @heraclitus-hq/cli announce --title "Offline mode" --summary "The app now works without a connection."
+ *   npx @heraclitus-hq/cli announce --from-release v2.4.0
+ *   npx @heraclitus-hq/cli init
  *
  * The same file is the GitHub Action heraclitus-hq/heraclitus: run with no command and INPUT_API-KEY set (as the
  * Actions runner does), it reads the release from the workflow's event. No dependencies; Node 18+.
@@ -16,7 +16,7 @@ import { execFileSync } from 'node:child_process'
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 
-const VERSION = '1.0.1'
+const VERSION = '1.1.0'
 const DEFAULT_API = 'https://app.heraclitus.io'
 const DOCS = 'https://docs.heraclitus.io/setup/github-action'
 const IN_ACTION = !process.argv[2] && 'INPUT_API-KEY' in process.env
