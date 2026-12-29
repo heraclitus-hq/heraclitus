@@ -16,7 +16,7 @@ import { execFileSync } from 'node:child_process'
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 
-const VERSION = '1.1.0'
+const VERSION = '1.1.3'
 const DEFAULT_API = 'https://app.heraclitus.io'
 const DOCS = 'https://docs.heraclitus.io/setup/github-action'
 const IN_ACTION = !process.argv[2] && 'INPUT_API-KEY' in process.env
