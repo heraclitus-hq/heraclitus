@@ -1,0 +1,52 @@
+name: Heraclitus Announce
+description: Social media for developers. Turns each published release into posts for X, LinkedIn and Bluesky, in your voice, waiting for your approval. No repo access.
+author: Heraclitus
+branding:
+  icon: send
+  color: red
+inputs:
+  api-key:
+    description: Your Heraclitus API key (Settings → Developers). Pass it from a secret, e.g. secrets.HERACLITUS_API_KEY.
+    required: true
+  product:
+    description: The product name or id in Heraclitus. Only needed when this repo isn't set on a product, or you have several.
+    required: false
+  path:
+    description: The folder of the product in a monorepo, e.g. apps/web.
+    required: false
+  title:
+    description: Overrides the release name.
+    required: false
+  summary:
+    description: Overrides the release notes. Use it when the action runs on something other than a release.
+    required: false
+  details:
+    description: More context for the writer (why it matters, limits).
+    required: false
+  version:
+    description: Overrides the release tag.
+    required: false
+  url:
+    description: Overrides the release link.
+    required: false
+  images:
+    description: Public https links to screenshots to attach, separated by spaces or commas.
+    required: false
+  prereleases:
+    description: Set to true to announce pre-releases too.
+    required: false
+    default: 'false'
+  api-url:
+    description: The Heraclitus address. Leave it as it is.
+    required: false
+    default: https://app.heraclitus.io
+outputs:
+  change-id:
+    description: The change's id in Heraclitus.
+  status:
+    description: waiting (drafts wait for approval), posted, or not_news.
+  link:
+    description: Where to review the drafts.
+runs:
+  using: node24
+  main: heraclitus.mjs
