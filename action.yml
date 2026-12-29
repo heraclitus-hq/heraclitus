@@ -3,7 +3,7 @@ description: Social media for developers. Each release becomes posts for X, Link
 author: Heraclitus
 branding:
   icon: send
-  color: red
+  color: gray-dark
 inputs:
   api-key:
     description: Your Heraclitus API key (Settings → Developers). Pass it from a secret, e.g. secrets.HERACLITUS_API_KEY.
