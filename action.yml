@@ -1,4 +1,4 @@
-name: Heraclitus Announce
+name: Heraclitus
 description: Social media for developers. Turns each published release into posts for X, LinkedIn and Bluesky, in your voice, waiting for your approval. No repo access.
 author: Heraclitus
 branding:
@@ -49,4 +49,4 @@ outputs:
     description: Where to review the drafts.
 runs:
   using: node24
-  main: heraclitus.mjs
+  main: bin/heraclitus.mjs

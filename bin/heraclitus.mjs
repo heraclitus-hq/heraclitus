@@ -9,14 +9,14 @@
  *   npx heraclitus announce --from-release v2.4.0
  *   npx heraclitus init
  *
- * The same file is the GitHub Action heraclitus-hq/announce: run with no command and INPUT_API-KEY set (as the
+ * The same file is the GitHub Action heraclitus-hq/heraclitus: run with no command and INPUT_API-KEY set (as the
  * Actions runner does), it reads the release from the workflow's event. No dependencies; Node 18+.
  */
 import { execFileSync } from 'node:child_process'
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 
-const VERSION = '1.0.0'
+const VERSION = '1.0.1'
 const DEFAULT_API = 'https://app.heraclitus.io'
 const DOCS = 'https://docs.heraclitus.io/setup/github-action'
 const IN_ACTION = !process.argv[2] && 'INPUT_API-KEY' in process.env
@@ -272,7 +272,7 @@ jobs:
   announce:
     runs-on: ubuntu-latest
     steps:
-      - uses: heraclitus-hq/announce@v1
+      - uses: heraclitus-hq/heraclitus@v1
         with:
           api-key: \${{ secrets.HERACLITUS_API_KEY }}${product ? `\n          product: ${JSON.stringify(product)}` : ''}
 `

@@ -1,0 +1,53 @@
+{
+  "name": "heraclitus",
+  "version": "1.0.1",
+  "description": "Social media for developers. Send your release notes to Heraclitus from your terminal or CI, and get posts for X, LinkedIn and Bluesky written in your voice. Needs an API key, not access to your repo.",
+  "homepage": "https://docs.heraclitus.io/setup/cli",
+  "bugs": {
+    "url": "https://heraclitus.io",
+    "email": "support@heraclitus.io"
+  },
+  "type": "module",
+  "bin": {
+    "heraclitus": "bin/heraclitus.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "release-notes",
+    "changelog",
+    "announce",
+    "social-media",
+    "github-action",
+    "release",
+    "developer-marketing",
+    "x",
+    "linkedin",
+    "bluesky",
+    "heraclitus"
+  ],
+  "author": "Heraclitus <support@heraclitus.io> (https://heraclitus.io)",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heraclitus-hq/heraclitus.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0"
+  }
+}
