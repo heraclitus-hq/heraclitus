@@ -1,5 +1,5 @@
-name: Heraclitus
-description: Social media for developers. Turns each published release into posts for X, LinkedIn and Bluesky, in your voice, waiting for your approval. No repo access.
+name: Heraclitus Release Posts
+description: Social media for developers. Each release becomes posts for X, LinkedIn and Bluesky in your voice. No repo access.
 author: Heraclitus
 branding:
   icon: send
