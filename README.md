@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/marketplace/actions/heraclitus-social-poster"><img src="https://heraclitus.io/gh/btn-action.png" alt="Use the GitHub Action" height="48" /></a>
-  <a href="https://app.heraclitus.io"><img src="https://heraclitus.io/gh/btn-key.png" alt="Get your API key" height="48" /></a>
+  <a href="https://app.heraclitus.io/auth?via=action"><img src="https://heraclitus.io/gh/btn-key.png" alt="Get your API key" height="48" /></a>
   <a href="https://docs.heraclitus.io/setup/github-action"><img src="https://heraclitus.io/gh/btn-docs.png" alt="Read the docs" height="48" /></a>
   <a href="https://heraclitus.io/try"><img src="https://heraclitus.io/gh/btn-try.png" alt="Try it free" height="48" /></a>
 </p>
@@ -289,7 +289,7 @@ It announces features and skips chores, tests, CI, docs and dependency bumps. A 
 <details>
 <summary><b>Where do I get an API key?</b></summary>
 
-In [Heraclitus](https://app.heraclitus.io): **Settings → Developers → New key**. New here? [Try it free](https://heraclitus.io/try).
+[Sign in with GitHub](https://app.heraclitus.io/auth?via=action): the API key is on the first screen. Already set up? **Settings → Developers → New key**. New here? [Try it free](https://heraclitus.io/try).
 </details>
 
 <br />
