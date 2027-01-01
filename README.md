@@ -14,6 +14,7 @@
   <a href="https://github.com/marketplace/actions/heraclitus-social-poster"><img src="https://img.shields.io/badge/Marketplace-Heraclitus%20Social%20Poster-1E1A16?style=flat-square&logo=githubactions&logoColor=F3EBDD" alt="GitHub Marketplace" /></a>
   <a href="https://www.npmjs.com/package/@heraclitus-hq/cli"><img src="https://img.shields.io/npm/v/@heraclitus-hq/cli?style=flat-square&color=D9542B&label=npm&logo=npm&logoColor=white" alt="npm version" /></a>
   <a href="#-never-reads-your-code"><img src="https://img.shields.io/badge/repo%20access-none-8B6F4E?style=flat-square" alt="No repo access" /></a>
+  <a href="https://heraclitus.io/?ref=badge&p=heraclitus"><img src="https://heraclitus.io/badge.svg" alt="Releases announced by Heraclitus" /></a>
   <a href="#licence"><img src="https://img.shields.io/badge/licence-MIT-5C544B?style=flat-square" alt="MIT" /></a>
 </p>
 
